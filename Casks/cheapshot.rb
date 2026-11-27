@@ -1,6 +1,6 @@
 cask "cheapshot" do
-  version "0.1.11"
-  sha256 "5827e861ebf8353fc06f8d56ea2ff37e965db52de4fcff7a23aa543f8ffb45be"
+  version "0.1.12"
+  sha256 "aa605bd91b0edc714a57783aeca2feb3e7c6aa09ce80d392a355603c16eb5ab8"
 
   url "https://github.com/andremorata/cheapshot/releases/download/v#{version}/cheapshot-#{version}.zip"
   name "cheapshot"
