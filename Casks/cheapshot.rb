@@ -13,12 +13,8 @@ cask "cheapshot" do
   app "cheapshot.app"
 
   zap trash: [
+    "~/Library/Containers/com.andremorata.cheapshot",
     "~/Library/Logs/cheapshot.log",
     "~/Library/Preferences/com.andremorata.cheapshot.plist",
   ]
-
-  caveats <<~EOS
-    cheapshot is not notarized. On first launch, open System Settings,
-    go to Privacy & Security and click "Open Anyway".
-  EOS
 end
