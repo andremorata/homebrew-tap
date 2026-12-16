@@ -1,6 +1,6 @@
 cask "spkup" do
-  version "0.10.1"
-  sha256 "25fef188242b2a6a178a51a65f82764196f2a1008989d9f92e9be3172dc5f9fa"
+  version "0.10.2"
+  sha256 "67f41820c6dbeb09391d8a4219a6cfbfaa9fdc8e82ddfb2d4e0113fc80401532"
 
   url "https://github.com/andremorata/spkup/releases/download/v#{version}/spkup-#{version}-macos-arm64-notarized.zip"
   name "spkup"
